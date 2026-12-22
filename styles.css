@@ -41,8 +41,9 @@ body {
 .site-header {
   position: fixed;
   top: 18px;
-  left: 24px;
-  right: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1320px, calc(100vw - 40px));
   z-index: 90;
   display: flex;
   align-items: center;
@@ -260,7 +261,7 @@ body {
 .card-pos-2 { top: 43%; left: 16%; }
 .card-pos-3 { top: 53%; left: 34%; }
 .card-pos-4 { top: 38%; right: 18%; }
-.card-pos-5 { top: 57%; right: 13%; }
+.card-pos-5 { top: 57%; right: 16%; }
 
 .hero-bottom-title {
   position: relative;
