@@ -58,7 +58,7 @@ export default function Navbar({ isLight, onNavigate }) {
           <a href="#scene-editorial" onClick=${(e) => handleLink(e, "#scene-editorial")} className="menu-row" role="menuitem">05 · Projects & Impact</a>
           <a href="#scene-contact" onClick=${(e) => handleLink(e, "#scene-contact")} className="menu-row" role="menuitem">06 · About & Contact</a>
           <div className="menu-footer-links">
-            <a href="https://github.com/ayushdixit" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://github.com/ayushdixit1-av" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://linkedin.com/in/ayushdixit" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="mailto:ayushdixitvsecpanki@gmail.com">Email</a>
           </div>

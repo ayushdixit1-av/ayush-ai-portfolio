@@ -11,9 +11,10 @@ const PROJECTS = [
     category: "multimodal",
     badge: "Qwen2.5-VL-7B · Remote Sensing",
     title: "Sat-Query AI",
-    desc: "Natural-language interaction with satellite imagery integrating Qwen2.5-VL-7B-Instruct and RSCoVLM-7B-2512 for land-cover analysis.",
+    desc: "Natural-language interaction with satellite imagery integrating Qwen2.5-VL-7B-Instruct and RSCoVLM-7B-2512 for land-cover analysis on BigEarthNet and VRSBench.",
     tags: ["Python", "VLM", "LoRA / QLoRA", "Tesla T4"],
-    img: "assets/earth-globe.png"
+    img: "assets/earth-globe.png",
+    repo: "https://github.com/ayushdixit1-av/satquery-ai"
   },
   {
     id: "codeagent",
@@ -22,7 +23,8 @@ const PROJECTS = [
     title: "Self-Correcting Codebase Agent",
     desc: "Multi-agent Coder + Tester system using AST chunking and ChromaDB retrieval to generate targeted Python patches, Pytest-verified via FastAPI.",
     tags: ["LangGraph", "ChromaDB", "Docker", "FastAPI"],
-    img: "assets/neural-network.png"
+    img: "assets/neural-network.png",
+    repo: "https://github.com/ayushdixit1-av/self-correcting-codebase-agent"
   },
   {
     id: "vetcrack",
@@ -31,7 +33,8 @@ const PROJECTS = [
     title: "VetCrack",
     desc: "Live EdTech platform for veterinary students with structured exam preparation, responsive React + Node.js modules, and real-time feedback.",
     tags: ["React.js", "Node.js", "REST API", "Production"],
-    img: "assets/dot-orb.png"
+    img: "assets/dot-orb.png",
+    repo: "https://github.com/ayushdixit1-av/vetcrack-backend"
   }
 ];
 
@@ -134,7 +137,7 @@ export default function Scene5Editorial() {
               <div className="ed-tags">
                 ${p.tags.map((t) => html`<span key=${t}>${t}</span>`)}
               </div>
-              <a href="https://github.com/ayushdixit" target="_blank" rel="noopener noreferrer" className="pill-md-light">
+              <a href=${p.repo} target="_blank" rel="noopener noreferrer" className="pill-md-light">
                 <span>View on GitHub</span>
                 <span className="arrow-circle-dark">→</span>
               </a>

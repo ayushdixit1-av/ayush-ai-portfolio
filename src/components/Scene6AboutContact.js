@@ -114,7 +114,7 @@ export default function Scene6AboutContact() {
         <div className="footer-bottom">
           <span>© 2026 Ayush Dixit · B.Tech CSE '27 · Kanpur, India</span>
           <div className="footer-links-inline">
-            <a href="https://github.com/ayushdixit" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://github.com/ayushdixit1-av" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://linkedin.com/in/ayushdixit" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="mailto:ayushdixitvsecpanki@gmail.com">ayushdixitvsecpanki@gmail.com</a>
           </div>
